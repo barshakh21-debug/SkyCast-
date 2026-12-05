@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyCast - Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+
+    <div id="weatherEffects" class="weather-effects"></div>
+
+    
+
+    <div class="container">
+
+        <header>
+            <h1>☁ SkyCast</h1>
+            <p> Weather Dashboard</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            <h2 id="cityName">Search for a City</h2>
+            <p id="date">--</p>
+
+            <div class="weather-info">
+
+                <img id="weatherIcon" src="" alt="Weather Icon">
+
+                <div>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="weatherCondition">Weather condition</p>
+                </div>
+
+            </div>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>💨 Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>🌡 Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Forecast -->
+        <section class="forecast-section">
+
+            <h2>5-Day Weather Forecast</h2>
+
+            <div id="forecast" class="forecast-container">
+                <p>Search a city to see the forecast.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 SkyCast | Weather Dashboard Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
