@@ -4,8 +4,7 @@
    Complete Updated JavaScript
 ===================================== */
 
-// Your NEW OpenWeatherMap API Key
-const API_KEY = "cb53b0b5561d09846c6e5af710e4dedb";
+
 
 
 // HTML Elements
