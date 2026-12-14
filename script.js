@@ -65,8 +65,7 @@ async function getWeather(city) {
     try {
 
         const weatherURL =
-            `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
-
+        `/api/weather?city=${encodeURIComponent(city)}&type=weather`;
         const response = await fetch(weatherURL);
 
         if (!response.ok) {
