@@ -379,8 +379,7 @@ function setWeatherTheme(data) {
 async function getForecast(lat, lon) {
 
     const forecastURL =
-        `https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`;
-
+       `/api/weather?city=${encodeURIComponent(city)}&type=forecast`;
     const response = await fetch(forecastURL);
 
     if (!response.ok) {
