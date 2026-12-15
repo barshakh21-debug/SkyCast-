@@ -77,7 +77,7 @@ async function getWeather(city) {
         displayWeather(data);
 
         // Get 5-Day Forecast
-        await getForecast(data.coord.lat, data.coord.lon);
+        await getForecast(city);
 
         message.textContent = "";
 
@@ -376,7 +376,7 @@ function setWeatherTheme(data) {
 // GET 5-DAY WEATHER FORECAST
 // =====================================
 
-async function getForecast(lat, lon) {
+async function getForecast(city) {
 
     const forecastURL =
        `/api/weather?city=${encodeURIComponent(city)}&type=forecast`;
